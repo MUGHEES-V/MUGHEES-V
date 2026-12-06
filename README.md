@@ -9,8 +9,4 @@ I quote numbers with the test set they came from, and I say what I have not test
 - [outreach-pipeline](https://github.com/MUGHEES-V/outreach-pipeline): ten small Python services over one SQLite database. The tests kill the run at every outside call and check that no email is sent twice.
 - [obd2-esp32-reader](https://github.com/MUGHEES-V/obd2-esp32-reader): ESP32 firmware that reads engine data through an OBD-II adapter. The logic is tested on a PC against a simulated adapter. It has not run on hardware yet.
 
-### What I have not done
-
-I have not trained a foundation model or run a service at very high request volume. Most of my results come from internal test sets.
-
 [mugheesulhaq.online](https://mugheesulhaq.online) · [LinkedIn](https://www.linkedin.com/in/mughees-ml-engineer)
