@@ -88,7 +88,7 @@ Every experiment behind these projects is on [one page](https://mugheesulhaq.onl
 <td width="50%" valign="top">
 <b><a href="https://github.com/MUGHEES-V/tiny-neural-field">tiny-neural-field</a></b><br>
 A neural network that learns a picture while you watch, in your browser tab. Plain JavaScript in one file, with the backward pass and the Adam optimiser written by hand. No library and no server.<br><br>
-<b>38.6 dB</b> PSNR on a 256 × 256 painting after 3,000 steps, which took 3.7 seconds in Node on one thread. The tests check the gradient against finite differences, and a script breaks the code 21 ways to prove the tests notice.<br><br>
+<b>38.6 dB</b> PSNR on a 256 × 256 painting after 3,000 training steps. The tests check the gradient against finite differences, and a script breaks the code 21 ways to prove the tests notice.<br><br>
 <b><a href="https://mughees-v.github.io/tiny-neural-field/">Open the live demo</a></b>: drop in your own picture, or push the learning rate until it breaks.
 </td>
 </tr>
