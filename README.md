@@ -80,6 +80,20 @@ Every experiment behind these projects is on [one page](https://mugheesulhaq.onl
 
 ## Code on GitHub
 
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://mughees-v.github.io/tiny-neural-field/"><img src="https://raw.githubusercontent.com/MUGHEES-V/tiny-neural-field/main/media/training.gif" width="100%" alt="A painting on the left, and on the right the network's picture of it, going from grey noise to a close copy in 3,000 steps"></a>
+</td>
+<td width="50%" valign="top">
+<b><a href="https://github.com/MUGHEES-V/tiny-neural-field">tiny-neural-field</a></b><br>
+A neural network that learns a picture while you watch, in your browser tab. Plain JavaScript in one file, with the backward pass and the Adam optimiser written by hand. No library and no server.<br><br>
+<b>38.6 dB</b> PSNR on a 256 × 256 painting after 3,000 steps, which took 3.7 seconds in Node on one thread. The tests check the gradient against finite differences, and a script breaks the code 21 ways to prove the tests notice.<br><br>
+<b><a href="https://mughees-v.github.io/tiny-neural-field/">Open the live demo</a></b>: drop in your own picture, or push the learning rate until it breaks.
+</td>
+</tr>
+</table>
+
 - [defect-detection](https://github.com/MUGHEES-V/defect-detection): a casting defect classifier, from notebook to ONNX to a tested FastAPI service. On 195 test images it missed 0 of 117 defective parts, with 2 false positives.
 - [local-rag-agent](https://github.com/MUGHEES-V/local-rag-agent): a question-answering service that runs on one machine. A router chooses between a direct answer, a knowledge base and web search. It routed 29 of 30 held-out questions correctly. One of its six pass marks failed, and the README shows why.
 - [outreach-pipeline](https://github.com/MUGHEES-V/outreach-pipeline): ten small Python services over one SQLite database. The tests kill the run at every outside call and check that no email is sent twice.
