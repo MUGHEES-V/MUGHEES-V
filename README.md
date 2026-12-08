@@ -116,6 +116,17 @@ Click five plants in a drone picture and it marks the rest. A frozen DINOv2 mode
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/MUGHEES-V/inpaint-compositor"><img src="https://raw.githubusercontent.com/MUGHEES-V/inpaint-compositor/main/media/demo_room-a.jpg" width="100%" alt="A dining table with a vase of flowers outlined in yellow, then the same corner of the room with the vase removed twice: the old way and with my pipeline"></a>
+<sub>Picture: cut from "Interior, Duncan House, Polymath Park, Acme, PA" by w_lemay (CC BY-SA 2.0), with my edits and labels; the picture stays under that licence.</sub>
+</td>
+<td width="50%" valign="top">
+<b><a href="https://github.com/MUGHEES-V/inpaint-compositor">inpaint-compositor</a></b><br>
+Brush over an object and a model fills the hole. This is everything around the model: a full-resolution crop, colour correction from a ring outside the hole, and a Poisson blend, so the edit does not show as a patch. It works with any inpainting model.<br><br>
+<b>0 pixels changed</b> outside the hole in 180 of 180 test cases on ten photos of 10 to 24.5 megapixels, where the usual soft-edged paste changed a median of 10,627. The fill was closer to the truth in all 180. The README also tells how a second look caught a flattering bug in my own seam figure before I published it.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://mughees-v.github.io/run-log/"><img src="https://raw.githubusercontent.com/MUGHEES-V/run-log/main/media/page.png" width="100%" alt="A page headed Experiments: 114 runs logged, 35 killed, 26 shipped, with one small square per run in a row per project"></a>
 </td>
 <td width="50%" valign="top">
