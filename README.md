@@ -103,6 +103,17 @@ Counts crop plants in drone pictures with a vegetation index and plain image pro
 <b>F1 0.955 to 0.986</b> on the five best of 11 held-out sessions of a public dataset, with the count within 6%. Settings were frozen in a commit before the held-out sessions were run once, and the page shows every session, including the ones where touching plants defeat the method.
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://mughees-v.github.io/run-log/"><img src="https://raw.githubusercontent.com/MUGHEES-V/run-log/main/media/page.png" width="100%" alt="A page headed Experiments: 114 runs logged, 35 killed, 26 shipped, with one small square per run in a row per project"></a>
+</td>
+<td width="50%" valign="top">
+<b><a href="https://github.com/MUGHEES-V/run-log">run-log</a></b><br>
+Every training run and experiment I logged, each with a verdict, and the small tool that turns the log into one page. No dependencies.<br><br>
+<b>114 runs</b> across 12 projects: 26 shipped and 35 killed, with the reason written next to each.<br><br>
+<b><a href="https://mughees-v.github.io/run-log/">Open the log</a></b> and filter by project or by verdict.
+</td>
+</tr>
 </table>
 
 - [defect-detection](https://github.com/MUGHEES-V/defect-detection): a casting defect classifier, from notebook to ONNX to a tested FastAPI service. On 195 test images it missed 0 of 117 defective parts, with 2 false positives.
