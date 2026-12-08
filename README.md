@@ -116,6 +116,8 @@ Every training run and experiment I logged, each with a verdict, and the small t
 </tr>
 </table>
 
+- [eval-gates](https://github.com/MUGHEES-V/eval-gates): pass marks for an evaluation, written and sealed before the run. It prints a verdict per mark, fails the build on a miss, and refuses to give a verdict if the marks were edited afterwards. 186 tests, and a script that breaks the code 42 ways to prove the tests notice.
+- [enhancement-runtime](https://github.com/MUGHEES-V/enhancement-runtime): a template for running several image enhancements behind one runtime, so validation, errors and deployment are written once. Three serving shapes share one runner. CI builds the Docker image and sends it a real request.
 - [defect-detection](https://github.com/MUGHEES-V/defect-detection): a casting defect classifier, from notebook to ONNX to a tested FastAPI service. On 195 test images it missed 0 of 117 defective parts, with 2 false positives.
 - [local-rag-agent](https://github.com/MUGHEES-V/local-rag-agent): a question-answering service that runs on one machine. A router chooses between a direct answer, a knowledge base and web search. It routed 29 of 30 held-out questions correctly. One of its six pass marks failed, and the README shows why.
 - [outreach-pipeline](https://github.com/MUGHEES-V/outreach-pipeline): ten small Python services over one SQLite database. The tests kill the run at every outside call and check that no email is sent twice.
