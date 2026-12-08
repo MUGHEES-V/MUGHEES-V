@@ -105,6 +105,17 @@ Counts crop plants in drone pictures with a vegetation index and plain image pro
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/MUGHEES-V/click-to-detect"><img src="https://raw.githubusercontent.com/MUGHEES-V/click-to-detect/main/media/works.jpg" width="100%" alt="Rows of sugar beet seen from a drone, each plant in a white box with a red dot on it, and two yellow rings where the user clicked"></a>
+<sub>Picture: a cut-out from the UAVmulticrop dataset (David et al. 2021, CC BY 4.0) with the clicks, my detections and the dataset's boxes drawn on it.</sub>
+</td>
+<td width="50%" valign="top">
+<b><a href="https://github.com/MUGHEES-V/click-to-detect">click-to-detect</a></b><br>
+Click five plants in a drone picture and it marks the rest. A frozen DINOv2 model describes the picture once, and a tiny classifier is fitted on the clicks in under a second. Nothing is trained per field and it needs no GPU.<br><br>
+<b>F1 0.955 to 0.990</b> from five clicks on the five best of 11 held-out sessions of a public dataset, including large sugar beet that the index method above misses. Settings were frozen in a commit before the held-out sessions were run once, and the page shows every session, including the maize where it falls short.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://mughees-v.github.io/run-log/"><img src="https://raw.githubusercontent.com/MUGHEES-V/run-log/main/media/page.png" width="100%" alt="A page headed Experiments: 114 runs logged, 35 killed, 26 shipped, with one small square per run in a row per project"></a>
 </td>
 <td width="50%" valign="top">
