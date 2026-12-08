@@ -92,6 +92,17 @@ A neural network that learns a picture while you watch, in your browser tab. Pla
 <b><a href="https://mughees-v.github.io/tiny-neural-field/">Open the live demo</a></b>: drop in your own picture, or push the learning rate until it breaks.
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/MUGHEES-V/exg-plant-counter"><img src="https://raw.githubusercontent.com/MUGHEES-V/exg-plant-counter/main/media/works.jpg" width="100%" alt="Young sugar beet plants in rows on bare soil, seen from a drone, each marked with one red dot"></a>
+<sub>Picture: a cut-out from the UAVmulticrop dataset (David et al. 2021, CC BY 4.0) with my detections drawn on it.</sub>
+</td>
+<td width="50%" valign="top">
+<b><a href="https://github.com/MUGHEES-V/exg-plant-counter">exg-plant-counter</a></b><br>
+Counts crop plants in drone pictures with a vegetation index and plain image processing. No network and nothing to train. It writes points for a GIS and for an annotation tool.<br><br>
+<b>F1 0.955 to 0.986</b> on the five best of 11 held-out sessions of a public dataset, with the count within 6%. Settings were frozen in a commit before the held-out sessions were run once, and the page shows every session, including the ones where touching plants defeat the method.
+</td>
+</tr>
 </table>
 
 - [defect-detection](https://github.com/MUGHEES-V/defect-detection): a casting defect classifier, from notebook to ONNX to a tested FastAPI service. On 195 test images it missed 0 of 117 defective parts, with 2 false positives.
