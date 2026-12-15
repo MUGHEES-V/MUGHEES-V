@@ -127,6 +127,17 @@ Brush over an object and a model fills the hole. This is everything around the m
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/MUGHEES-V/sky-mask-fusion"><img src="https://raw.githubusercontent.com/MUGHEES-V/sky-mask-fusion/main/media/replaced.jpg" width="100%" alt="Two photos of a castellated house under a grey sky, the sky mask of each, and the same photos with a blue sky"></a>
+<sub>Picture: from two photos of Arbury Hall by Elliott Brown (CC BY-SA 2.0), with my masks, a sky by W.carter (CC0) and labels; the picture stays under that licence.</sub>
+</td>
+<td width="50%" valign="top">
+<b><a href="https://github.com/MUGHEES-V/sky-mask-fusion">sky-mask-fusion</a></b><br>
+A new sky behind a photo of a house. A sky network that sees the whole photo is joined with a colour model fitted to that one photo, and the colour model is trusted only where the network agrees. So the twigs come back and the windows do not turn into sky.<br><br>
+On 845 held-out pictures the rule cuts those with a visible window error <b>from 76 to 5</b>. The mask error around fine branches falls from 0.23 to 0.09. Four of six pass marks were met, and the README explains the two misses.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://mughees-v.github.io/run-log/"><img src="https://raw.githubusercontent.com/MUGHEES-V/run-log/main/media/page.png" width="100%" alt="A page headed Experiments: 114 runs logged, 35 killed, 26 shipped, with one small square per run in a row per project"></a>
 </td>
 <td width="50%" valign="top">
