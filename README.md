@@ -149,6 +149,17 @@ A first pass for image labelling. Hundreds of larvae in a cup are outlined with 
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/MUGHEES-V/plate-corners"><img src="https://raw.githubusercontent.com/MUGHEES-V/plate-corners/main/media/working_rear.jpg" width="100%" alt="A small white car seen from behind in a car park, its green number plate blurred and outlined in green by the model"></a>
+<sub>Picture: "Wuling Hongguang Mini EV rear, Dongguan" by メイド理世 (Wikimedia Commons, CC BY-SA 4.0), shrunk, with the model's blur and outline; the picture stays under that licence.</sub>
+</td>
+<td width="50%" valign="top">
+<b><a href="https://github.com/MUGHEES-V/plate-corners">plate-corners</a></b><br>
+Finds car number plates as four corners and blurs them. A small network in plain PyTorch, trained from random weights on a public dataset, and run through ONNX Runtime on the processor in 25 ms for a 1280 × 720 photo. The trained model is in the release.<br><br>
+<b>96.5%</b> of plates found on 5,006 held-out CCPD2020 photos, at 97.6% precision. Growing the blur by half a plate's height takes the plates fully covered from 9.9% to 98.2%. Six of ten pass marks were met. It has seen only green Chinese plates and finds none from other countries, and the README says so first.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://mughees-v.github.io/run-log/"><img src="https://raw.githubusercontent.com/MUGHEES-V/run-log/main/media/page.png" width="100%" alt="A page headed Experiments: 114 runs logged, 35 killed, 26 shipped, with one small square per run in a row per project"></a>
 </td>
 <td width="50%" valign="top">
