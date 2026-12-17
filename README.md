@@ -193,6 +193,17 @@ Colour and exposure correction with a 3D lookup table that a small network predi
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/MUGHEES-V/scene-router"><img src="https://raw.githubusercontent.com/MUGHEES-V/scene-router/main/media/works.jpg" width="100%" alt="Six public photos, two rooms, two houses and two aerial views of a town, each with the small network's answer written under it"></a>
+<sub>Picture: from photos by Jeremy Levine (CC BY 2.0), w_lemay (CC BY-SA 2.0), Redideo (photo by Drone Company San Diego) and Lectrician2 (CC BY-SA 4.0); the picture stays under CC BY-SA.</sub>
+</td>
+<td width="50%" valign="top">
+<b><a href="https://github.com/MUGHEES-V/scene-router">scene-router</a></b><br>
+Says whether a photo was taken inside, outside at ground level, or from a drone. A 16 MB EfficientNet-B0 learns from a frozen DINOv2 ViT-L teacher, runs from ONNX on the processor (4 ms for the network), and answers "not sure" below a threshold set on tuning photos.<br><br>
+<b>95.4%</b> on 3,000 held-out photos from its training sources, and 95 to 98% on inside and outside photos from SUN397 and MIT Indoor 67. Two of nine pass marks were met. The README leads with the big miss: on 100 low drone frames of two buildings from another source it gets 25 right, and zero-shot CLIP does better.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://mughees-v.github.io/run-log/"><img src="https://raw.githubusercontent.com/MUGHEES-V/run-log/main/media/page.png" width="100%" alt="A page headed Experiments: 114 runs logged, 35 killed, 26 shipped, with one small square per run in a row per project"></a>
 </td>
 <td width="50%" valign="top">
