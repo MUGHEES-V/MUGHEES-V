@@ -182,6 +182,17 @@ Reads how many degrees a photo of a building or a room is tilted, from −25 to 
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/MUGHEES-V/adaptive-lut"><img src="https://raw.githubusercontent.com/MUGHEES-V/adaptive-lut/main/media/before-after.jpg" width="100%" alt="A dining room, a house and a kitchen: a dull stand-in input, the picture after the predicted table, and the published photo"></a>
+<sub>Picture: from photos by w_lemay (CC BY-SA 2.0) and Jeremy Levine (CC BY 2.0), dulled as stand-ins and corrected; the picture stays under CC BY-SA 2.0.</sub>
+</td>
+<td width="50%" valign="top">
+<b><a href="https://github.com/MUGHEES-V/adaptive-lut">adaptive-lut</a></b><br>
+Colour and exposure correction with a 3D lookup table that a small network predicts for each photo, after Zeng et al., written from scratch: the trilinear interpolation, the tables, the training, signed strength controls and a banding score.<br><br>
+<b>+5.7 dB</b> over the untouched input on 498 held-out FiveK pictures (23.50 dB), and +2.3 dB over a single learned table. Twelve of fourteen pass marks were met. The two misses are the shadow limit meant to stop banding, and the README shows the picture where it makes things worse.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://mughees-v.github.io/run-log/"><img src="https://raw.githubusercontent.com/MUGHEES-V/run-log/main/media/page.png" width="100%" alt="A page headed Experiments: 114 runs logged, 35 killed, 26 shipped, with one small square per run in a row per project"></a>
 </td>
 <td width="50%" valign="top">
