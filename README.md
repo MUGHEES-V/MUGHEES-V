@@ -160,6 +160,17 @@ Finds car number plates as four corners and blurs them. A small network in plain
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/MUGHEES-V/denoise-distill"><img src="https://raw.githubusercontent.com/MUGHEES-V/denoise-distill/main/media/sidd.jpg" width="100%" alt="Two noisy smartphone blocks, then the large network's answer, the small network's answer and the clean block"></a>
+<sub>Picture: two validation blocks of SIDD (Abdelhamed, Lin and Brown 2018, MIT licence): noisy, teacher, student, clean.</sub>
+</td>
+<td width="50%" valign="top">
+<b><a href="https://github.com/MUGHEES-V/denoise-distill">denoise-distill</a></b><br>
+A large denoiser (SCUNet, 17.9M parameters) teaches a network of plain convolutions nine times smaller, and the clean pictures are never used in training. The small one runs on the processor in overlapping tiles and dithers before the 8-bit output.<br><br>
+<b>0.16 dB</b> behind the teacher on 1,280 held-out SIDD smartphone blocks (34.94 against 35.10 dB), and 29 times faster on a 1920 × 1080 photo. Five of seven pass marks were met as first written. On noise it was not taught with, it removes detail too, and the README leads its limits with that.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://mughees-v.github.io/run-log/"><img src="https://raw.githubusercontent.com/MUGHEES-V/run-log/main/media/page.png" width="100%" alt="A page headed Experiments: 114 runs logged, 35 killed, 26 shipped, with one small square per run in a row per project"></a>
 </td>
 <td width="50%" valign="top">
