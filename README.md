@@ -138,6 +138,17 @@ On 845 held-out pictures the rule cuts those with a visible window error <b>from
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/MUGHEES-V/label-first-pass"><img src="https://raw.githubusercontent.com/MUGHEES-V/label-first-pass/main/media/first_pass.jpg" width="100%" alt="Larvae in a glass cup, each outlined in magenta or cyan by species, with red boxes where a larva was missed"></a>
+<sub>Picture: a crop of a COYL-1 test photo (Dandrifosse et al. 2026, CC BY 4.0) with my outlines drawn on it.</sub>
+</td>
+<td width="50%" valign="top">
+<b><a href="https://github.com/MUGHEES-V/label-first-pass">label-first-pass</a></b><br>
+A first pass for image labelling. Hundreds of larvae in a cup are outlined with plain image processing, each is named by its colour, and the result is written as COCO and CVAT files, with a count of the corrections a reviewer still has to make.<br><br>
+<b>F1 0.756</b> on 26 held-out photos (4,268 larvae), against 0.192 for a threshold baseline, and 0.798 on 40 photos from other rooms and phones, at 0.07 s a photo on the processor. Three of five pass marks were met. On crowded dishes, touching larvae still leave corrections equal to 70% of the true count, and the README shows where they come from.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://mughees-v.github.io/run-log/"><img src="https://raw.githubusercontent.com/MUGHEES-V/run-log/main/media/page.png" width="100%" alt="A page headed Experiments: 114 runs logged, 35 killed, 26 shipped, with one small square per run in a row per project"></a>
 </td>
 <td width="50%" valign="top">
