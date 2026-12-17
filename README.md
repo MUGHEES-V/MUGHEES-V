@@ -171,6 +171,17 @@ A large denoiser (SCUNet, 17.9M parameters) teaches a network of plain convoluti
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/MUGHEES-V/photo-straighten"><img src="https://raw.githubusercontent.com/MUGHEES-V/photo-straighten/main/media/works.jpg" width="100%" alt="A kitchen, a country house and a bedroom, each tilted by a known angle and then turned level by the model, with the angle it read"></a>
+<sub>Picture: from photos by Jeremy Levine (CC BY 2.0), Elliott Brown and w_lemay (CC BY-SA 2.0), turned and cut; the picture stays under CC BY-SA 2.0.</sub>
+</td>
+<td width="50%" valign="top">
+<b><a href="https://github.com/MUGHEES-V/photo-straighten">photo-straighten</a></b><br>
+Reads how many degrees a photo of a building or a room is tilted, from −25 to +25, and turns it level with the largest crop that has no empty corner. DINOv2 with a head of angle bins; through ONNX Runtime on the processor, the network reads the tilt in about 40 ms.<br><br>
+<b>0.55°</b> mean error on 2,000 held-out photos from the training source, 86.5% of them within 1°. On photos from other sources it is much weaker: on York Urban a line detector with no training beat it (0.84° against 1.61°), and more training photos made that worse. Three of nine pass marks were met, and the README shows all nine.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://mughees-v.github.io/run-log/"><img src="https://raw.githubusercontent.com/MUGHEES-V/run-log/main/media/page.png" width="100%" alt="A page headed Experiments: 114 runs logged, 35 killed, 26 shipped, with one small square per run in a row per project"></a>
 </td>
 <td width="50%" valign="top">
